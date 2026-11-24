@@ -1026,6 +1026,7 @@ do
         require_cwd = true,
         condition = function(_, ctx) return find_local_prettier(ctx) ~= nil and has_prettier_config(ctx.dirname) end,
       },
+      biome = { require_cwd = true },
     },
   }
 
