@@ -2,6 +2,7 @@
 
 let
   settings = {
+    "config-version" = 2;
     "after-login-command" = [ ];
     "after-startup-command" = [ ];
     "start-at-login" = true;
@@ -12,6 +13,8 @@ let
     "accordion-padding" = 30;
     "default-root-container-layout" = "tiles";
     "default-root-container-orientation" = "auto";
+
+    "persistent-workspaces" = [ "0" "1" "2" "3" "4" "5" "6" "7" "8" "9" ];
 
     "key-mapping" = {
       "preset" = "qwerty";
