@@ -13,7 +13,6 @@ local suppressMaximizeRule = hl.window_rule({
 suppressMaximizeRule:set_enabled(false)
 
 hl.window_rule({
-	-- Fix some dragging issues with XWayland
 	name = "fix-xwayland-drags",
 	match = {
 		class = "^$",
@@ -25,23 +24,6 @@ hl.window_rule({
 	},
 
 	no_focus = true,
-})
-hl.window_rule({
-	name = "window-rule-steam-games",
-	match = {
-		class = "^(steam_app_.*)$",
-	},
-	monitor = monitors.primary,
-	workspace = "8",
-})
-
-hl.window_rule({
-	name = "window-rule-steam-app",
-	match = {
-		class = "^(steam)$",
-	},
-	monitor = monitors.secondary,
-	workspace = "9",
 })
 
 -- Hyprland-run windowrule
@@ -94,4 +76,32 @@ hl.window_rule({
 	opacity = "1.0 override 1.0 override",
 	opaque = true,
 	float = true,
+})
+
+-- apps
+hl.window_rule({
+	name = "window-rule-firefox-dev-edition",
+	match = {
+		class = "^(firefox-developer-edition*)$",
+	},
+	monitor = monitors.primary,
+	workspace = "2",
+})
+
+hl.window_rule({
+	name = "window-rule-steam-games",
+	match = {
+		class = "^(steam_app_.*)$",
+	},
+	monitor = monitors.primary,
+	workspace = "8",
+})
+
+hl.window_rule({
+	name = "window-rule-steam-app",
+	match = {
+		class = "^(steam)$",
+	},
+	monitor = monitors.secondary,
+	workspace = "9",
 })

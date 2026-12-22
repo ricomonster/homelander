@@ -29,9 +29,9 @@ local apps = vars.apps
 hl.on("hyprland.start", function()
 	hl.exec_cmd("sleep 0.5 && waybar & ")
 	hl.exec_cmd("hyprpaper & swayosd-server & /usr/lib/polkit-kde-authentication-agent-1")
-	hl.exec_cmd(apps.spotify, { workspace = "2" })
-	hl.exec_cmd(apps.discord, { workspace = "2" })
+	hl.exec_cmd(apps.discord, { workspace = "3" })
 	hl.exec_cmd(apps.helium, { workspace = "1" })
+	hl.exec_cmd(apps.spotify, { workspace = "9" })
 	hl.exec_cmd(apps.steam, { workspace = "9" })
 	-- hl.exec_cmd("blueman-applet")
 	hl.exec_cmd("mako")
@@ -168,5 +168,6 @@ hl.config({
 hl.config({
 	render = {
 		direct_scanout = false,
+		cm_auto_hdr = 0,
 	},
 })

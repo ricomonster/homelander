@@ -1,13 +1,14 @@
-{pkgs, ...}: {
+{ pkgs, ... }: {
   programs.zsh = {
     enable = true;
+    defaultKeymap = "emacs";
 
     shellAliases = {
       vi = "nvim";
       vim = "nvim";
-      ls = "eza --icons";
-      ll = "eza -l --icons";
-      la = "eza -la --icons";
+      ls = "eza --icons=auto";
+      ll = "eza -l --icons=auto";
+      la = "eza -la --icons=auto";
       yay = "yay --batchinstall --sudoloop";
     };
 
